@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/make-objects-with-incompatible-interfaces-work-together-514173dedf1f)
